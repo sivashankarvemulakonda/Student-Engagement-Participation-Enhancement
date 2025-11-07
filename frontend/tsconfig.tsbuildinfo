@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/interventionlist.tsx","./src/components/metriccard.tsx","./src/components/studentcard.tsx","./src/pages/dashboard.tsx","./src/pages/forumanalysis.tsx","./src/pages/modules.tsx","./src/pages/studentdetails.tsx","./src/pages/students.tsx"],"version":"5.9.3"}

@@ -1,0 +1,25 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+frontend/.env
+frontend/.env.*
+
+# Python
+backend/__pycache__/
+backend/.venv/
+backend/.venv*/
+backend/venv/
+backend/.env
+
+# DB (kept tracked currently; remove if you untrack later)
+# backend/app.db
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
